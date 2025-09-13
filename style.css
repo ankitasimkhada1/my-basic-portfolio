@@ -1,0 +1,219 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+     line-height:1.6;
+     color: #333;
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2c3e50;
+    color: rgb(255, 255, 255);
+    padding: 1rem 2rem;
+}
+header{
+    height: 70px;
+    background-color: #135ca5;
+    color: rgb(246, 244, 244);
+   
+}
+.services-header{
+    max-height: 40px;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 20px;
+
+    
+}
+.logo-img{
+    width:125px;
+    height:125px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid grey;
+    justify-content: left;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    
+    
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    
+}
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    transition:color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active{
+    color: rgb(5, 102, 137);
+
+}
+.burger{
+    display:none;
+    cursor: pointer;
+    font-size: 1.5rem;
+   
+}
+
+
+.hero{
+    text-align: center;
+    background-color: skyblue;
+    color: white;
+    padding: 4rem 2rem;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:1rem;
+    margin-top: 20px;
+    
+}
+
+.hero p{
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+
+}
+ .button{
+    background : rgb(12, 12, 85);
+    display:inline-block;
+    padding : 0.8rem 1.5rem;
+    color: white;
+    border:none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 10px;
+ }
+.featured{
+    padding: 3rem 2rem;
+    text-align: center;
+     background-color: antiquewhite;
+}
+.featured h2{
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+
+.cards{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: 1.5 rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 10px;
+    margin-left :10px;
+}
+
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 6px rgb(99, 81, 81); 
+
+}
+
+
+.services{
+    padding:3rem  2rem;
+    text-align: center;
+    background-color: antiquewhite;
+}
+.card{
+    background: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px black;
+    transition: transform 0.3s, box-shadow 0.3s;
+     margin-left: 10px;
+     margin-top: 10px;
+
+}
+
+.services-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.services h2{
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+.service-card{
+    background: white;
+    border-radius:10px;
+    padding: 1.5rem;
+    box-shadow: 0 6px 12px rgba(63, 56, 56, 0.15);
+    transition: all 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 4px 6px black;
+}
+
+.button:hover{
+    background: rgb(18, 98, 130);
+}
+
+
+footer{
+    text-align: center;
+    padding: 1.5rem;
+    background: #2c3e50;
+    color: white;
+}
+
+
+@media (max-width: 768px){
+    .nav-links{
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right:0;
+        background: #163a5f;
+        flex-direction: column;
+        align-items: center;
+        padding: 1 rem 0;
+        gap: 1 rem;
+
+    }
+    .nav-links.active{
+        display: flex;
+        transform: translateX(0%);
+    }
+    .burger{
+        display: inline-block;
+    }
+
+}
+ 
+@media(min-width:768px){
+    .cards,.services-grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+@media (min-width: 1024px) {
+  .cards, .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

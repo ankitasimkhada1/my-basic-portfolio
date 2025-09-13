@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services| Mysite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="services-header">
+       <nav>
+            <div class="logo"> Mysite</div>
+            <ul class="nav-links">
+                <li> <a href="index.html"class="in-active">Home</a></li>
+                <li> <a href="services.html" class="active">Services</a></li>
+            </ul>
+            <div class="burger">☰</div>
+        </nav>
+</header>
+
+
+
+<section class="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <h3>Web Design</h3>
+            <p>Custom websites with modern aesthetic</p>
+            <button class="button"> Learn More</button>
+        </div>
+
+
+        <div class="service-card">
+            <h3>SEO</h3>
+            <p>Increase your online visibility</p>
+             <button class="button"> Learn More</button>
+        </div>
+
+
+         <div class="service-card">
+            <h3>Mobile Apps</h3>
+            <p>Cross-platform app development</p>
+             <button class="button"> Learn More</button>
+        </div>
+
+
+         <div class="service-card">
+            <h3>UI/UX Design</h3>
+            <p>user centered design solution</p>
+             <button class="button"> Learn More</button>
+        </div>
+
+
+         <div class="service-card">
+            <h3>Cloud Services</h3>
+            <p>Scalable cloud infrastructure</p>
+             <button class="button"> Learn More</button>
+        </div>
+
+
+         <div class="service-card">
+            <h3>Digital Marketing</h3>
+            <p>Data-Driven marketing strategies.</p>
+         <button class="button"> Learn More</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>contact us</h4>
+    <p>phone: 9123456789</p>
+    <p>Email: weblab22@gmail.com</p>
+</footer>
+
+<script >
+    document.querySelector('.burger').addEventListner('click',  () => {
+        document.querySelector('.nav-links').classList.toggle('active');
+    });
+
+</script>
+    
+</body>
+</html>

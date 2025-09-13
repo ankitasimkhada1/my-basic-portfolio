@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Home |  MYSITE</title>
+    <link rel="stylesheet" href ="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo "> Mysite</div>
+            
+            <section>
+                    <img src="logo.png" alt="logo" class="logo-img">
+            </section>
+            
+
+
+
+            <ul class="nav-links">
+                <li >
+                     <a href="index.html" class="active">Home</a>
+                </li>
+                <li>
+                     <a href="services.html "  class="in-active">Services</a>
+                </li>
+            </ul>
+            <div class="burger">☰</div>
+        </nav>
+
+    </header>
+
+
+    <section class="hero">
+        <h1>Welcome To Mysite</h1>
+        <p>We build amazing digital experiences </p>
+        <button class="button"> Explore Services</button>
+
+    </section>
+
+
+    <section class="featured">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web design</h3>
+                <p>Beautiful , responsive websites tailored to your needs.</p>
+            </div>
+            <div class="card">
+                <h3>Seo Optimization</h3>
+                <p>Boost your search engine ranking</p>
+            </div>
+            <div class="card">
+                <h3>App Development</h3>
+                <p> Custom mobile application for iOS and Android.</p>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+<footer>
+    <p>contact us: 9123456789</p>
+    <p>email: weblab22@gmail.com</p>
+</footer>
+
+<script>
+    document.querySelector('.burger').addEventListener('click' , () => {
+        document.querySelector('.nav-links').classList.toggle('active');
+    });
+
+</script>
+    
+    
+</body>
+</html>
